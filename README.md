@@ -65,3 +65,4 @@ This repository contains Javascript problem solving exercises categorized into B
 - Group employees by department and include the employee with the highest salary in each department
 - Practice call, apply and bind
 - forEach Polyfill
+- Promise Polyfill
