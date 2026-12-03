@@ -2,7 +2,7 @@ class MyPromise {
     constructor(executor) {
         this.state = 'pending';
         this.value = undefined;
-        this.handlers = [];
+        this.handlers = []; // Queue of callback functions waiting to be executed when the promise is resolved or rejected
 
         const resolve = (value) => {
             if (this.state !== 'pending') return;
@@ -10,7 +10,7 @@ class MyPromise {
             this.state = 'fulfilled';
             this.value = value;
 
-            this.handlers.forEach((handler) => handler());
+            this.handlers.forEach((handler) => queueMicrotask(handler));
         }
 
         const reject = (reason) => {
@@ -19,7 +19,7 @@ class MyPromise {
             this.state = 'rejected';
             this.value = reason;
 
-            this.handlers.forEach((handler) => handler());
+            this.handlers.forEach((handler) => queueMicrotask(handler));
         }
 
         try {
@@ -54,7 +54,7 @@ class MyPromise {
             if (this.state === 'pending') {
                 this.handlers.push(handler);
             } else {
-                handler();
+                queueMicrotask(handler);
             }
         })
     }
