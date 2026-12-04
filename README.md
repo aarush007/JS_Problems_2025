@@ -45,25 +45,25 @@ This repository contains Javascript problem solving exercises categorized into B
 - Find second largest number from an array - Done
 - Word Logger - Done
 - this keyword - Done
-- Print all possible words of a string
-- Find most occuring character of a string
+- Print all possible words of a string - Done
+- Find most occuring character of a string - Done
 - Star Pattern
-- Two Sum Problem
+- Two Sum Problem - Done
 - Show Rating
-- Find the longest word in a sentence
-- Find occurences of characters in a string
-- Replace all spaces with a '-' or '\_'
-- Split an array into chunks of size N
-- Separate alphanumeric string
+- Find the longest word in a sentence - Done
+- Find occurences of characters in a string - Done
+- Replace all spaces with a '-' or '\_' - Done
+- Split an array into chunks of size N - Done
+- Separate alphanumeric string - Done
 
 ### Advanced
 
-- Group employees by department
-- Merge two arrays of objects by id
+- Group employees by department - Done
+- Merge two arrays of objects by id - Done
 - Map Polyfill - Done
 - Filter Polyfill - Done
 - Reduce Polyfill - Done
-- Group employees by department and include the employee with the highest salary in each department
+- Group employees by department and include the employee with the highest salary in each department - Done
 - Practice call, apply and bind - Done
-- forEach Polyfill
-- Promise Polyfill
+- forEach Polyfill - Done
+- Promise Polyfill - Done
